@@ -1,0 +1,9 @@
+{
+  "name": "forge-pi",
+  "version": "1.0.0",
+  "description": "pi extension: models on a private home server, with browser sign-in",
+  "private": true,
+  "type": "module",
+  "pi": { "extensions": ["./extensions/forge.ts"] },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*" }
+}
